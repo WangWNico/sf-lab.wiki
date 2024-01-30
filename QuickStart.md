@@ -1,5 +1,5 @@
 **Pre-reqs:**
-1. Install Virtual Box / VMWare https://www.virtualbox.org/wiki/Downloads
+1. Install Virtual Box / VMWare https://www.virtualbox.org/wiki/Downloads _Note: Virtual Box download will temporarily disconnect you from wifi_
 2. Create a Ubuntu 22.04 LTS VM (needs the ISO)
 3. Install docker and docker-compose
 4. Deploy the sysflow collector:
