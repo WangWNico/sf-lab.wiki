@@ -1,9 +1,9 @@
 **Pre-reqs:**\
-Install Virtual Box / VMWare:\
+1. Install Virtual Box / VMWare:\
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)\
-Create a Ubuntu 22.04 LTS VM (needs the ISO)\
-Install docker and docker-compos\
-Deploy the sysflow collector\
-Deployment: \
-https://github.com/sysflow-telemetry/sf-deployments \
-https://github.com/sysflow-telemetry/sf-deployments/tree/master/docker \
+2. Create a Ubuntu 22.04 LTS VM (needs the ISO)\
+3. Install docker and docker-compos\
+4. Deploy the sysflow collector\
+5. Deployment: \
+* https://github.com/sysflow-telemetry/sf-deployments \
+* https://github.com/sysflow-telemetry/sf-deployments/tree/master/docker
