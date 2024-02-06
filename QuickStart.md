@@ -7,7 +7,7 @@
 > 3. Allocate memory and processors up until the green section of the bar. Next.
 > 4. Allocate Hard Disk for approximately 20 GB. Next.
 > 5. Click Finish
-* Alternativce method of creating the virtual machine:
+* Alternative method of creating the virtual machine:
 > 1. Select file
 > 2. Go to Import Appliance
 > 3. Select the right iso file from the path that you downloaded the iso
