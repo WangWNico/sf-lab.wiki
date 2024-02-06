@@ -13,6 +13,9 @@
 > 3. Select the right iso file from the path that you downloaded the iso
 > 4. Configure machine preferences as listed above
 3. Install docker and docker-compose
+> Go to this Docker Website for installing Docker Desktop: https://www.docker.com/products/docker-desktop/
+> Click Download for Windows
+> Docker Compose comes with Docker Desktop
 4. Deploy the sysflow collector:
 * uname -a (min reqs for kernel: https://github.com/falcosecurity/libs?tab=readme-ov-file#drivers-officially-supported-architectures)
 * Deployment: https://github.com/sysflow-telemetry/sf-deployments
