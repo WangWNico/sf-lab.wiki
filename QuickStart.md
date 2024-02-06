@@ -2,11 +2,11 @@
 1. Install Virtual Box / VMWare https://www.virtualbox.org/wiki/Downloads _Note: Virtual Box download will temporarily disconnect you from wifi_
 2. Create a Ubuntu 22.04 LTS VM (needs the ISO) download it here: https://ubuntu.com/download/desktop
 * After downloading the ISO file:
-> 1. Run Virtual Box and in the Create Virtual Machine window select the downloaded file as the ISO image.
+> 1. Run Virtual Box and next to Fil, click the Machine button, then press "New...", then select the downloaded file as the ISO image.
 > 2. Create Username and Password. Next.
-> 3. Allocate memory and processors. Next.
-> 4. Allocate Hard Disk. Next.
-> 5. Click FInish
+> 3. Allocate memory and processors up until the green section of the bar. Next.
+> 4. Allocate Hard Disk for approximately 20 GB. Next.
+> 5. Click Finish
 3. Install docker and docker-compose
 4. Deploy the sysflow collector:
 * uname -a (min reqs for kernel: https://github.com/falcosecurity/libs?tab=readme-ov-file#drivers-officially-supported-architectures)
