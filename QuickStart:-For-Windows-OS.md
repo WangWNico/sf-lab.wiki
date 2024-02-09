@@ -2,7 +2,7 @@
 1. Install Virtual Box / VMWare https://www.virtualbox.org/wiki/Downloads _Note: Virtual Box download will temporarily disconnect you from wifi_
 2. Create a Ubuntu 22.04 LTS VM (needs the ISO) download it here: https://ubuntu.com/download/desktop
 * After downloading the ISO file:
-> 1. Run Virtual Box and next to Fil, click the Machine button, then press "New...", then select the downloaded file as the ISO image.
+> 1. Run Virtual Box and next to File, click the Machine button, then press "New...", then select the downloaded file as the ISO image.
 > 2. Create Username and Password. Next.
 > 3. Allocate memory and processors up until the green section of the bar. Next.
 > 4. Allocate Hard Disk for approximately 20 GB. Next.
