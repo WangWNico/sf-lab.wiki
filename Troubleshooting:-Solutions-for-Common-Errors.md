@@ -14,3 +14,9 @@ To resolve this issue, you need to download and install the Microsoft Visual C++
 
 ### ERROR: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
 
+**Description:**
+Docker can not find the Dockerfile in a given directory.
+
+**Solutions**
+1. Make sure current terminal directory is same as Dockerfile directory.
+2. If Dockerfile has .txt or similar extension and you can not manually remove it, run `ren Dockerfile.txt Dockerfile` in the terminal
