@@ -1,6 +1,5 @@
-`# Use an existing Docker image as a base`
+`# Use an existing Docker image as a base/n`
 `FROM ubuntu:latest`
-
 `# Update package lists and install git`
 `RUN apt-get update && apt-get install -y git`
 
