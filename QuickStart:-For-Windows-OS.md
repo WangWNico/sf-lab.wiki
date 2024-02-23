@@ -25,13 +25,13 @@
 > 1. Create a file named Dockerfile (must be named exactly this, no .txt or any other extensions)
 > 2. In Dockerfile write
 
- `FROM ubuntu:latest`
+> `FROM ubuntu:latest`
 
-`RUN apt-get update && apt-get install -y git`
+>`RUN apt-get update && apt-get install -y git`
 
-`WORKDIR /app`
+>`WORKDIR /app`
 
-`RUN git clone https://github.com/sysflow-telemetry/sf-apis`
+>`RUN git clone https://github.com/sysflow-telemetry/sf-apis`
 > 3. Open a terminal and navigate to directory containing Dockerfile
 > 4. Run ` docker buildx build -t sysflow_python_api.` in the terminal where 'sysflow_python_api' can be any descriptive name
 
