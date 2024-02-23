@@ -21,6 +21,21 @@
 * Deployment: https://github.com/sysflow-telemetry/sf-deployments
 * https://github.com/sysflow-telemetry/sf-deployments/tree/master/docker
 5. Deploy the sysflow Python APIs:
+* After installing Docker
+> 1. Create a file named Dockerfile (must be named exactly this, no .txt or any other extensions)
+> 2. In Dockerfile write:
+# Use an existing Docker image as a base
+FROM ubuntu:latest
+
+# Update package lists and install git
+RUN apt-get update && apt-get install -y git
+
+# Set the working directory inside the container
+WORKDIR /app
+
+# Clone the GitHub repository into the container
+RUN git clone https://github.com/sysflow-telemetry/sf-apis
+
 * https://hub.docker.com/r/sysflowtelemetry/sfnb (work with the data locally)
 * Or Collab: https://github.com/sysflow-telemetry/sf-lab (place the data in google drive)
 
