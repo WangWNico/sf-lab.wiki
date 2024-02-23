@@ -24,6 +24,7 @@
 * After installing Docker
 > 1. Create a file named Dockerfile (must be named exactly this, no .txt or any other extensions)
 > 2. In Dockerfile write
+
  `FROM ubuntu:latest`
 
 `RUN apt-get update && apt-get install -y git`
