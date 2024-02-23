@@ -24,6 +24,13 @@
 * After installing Docker
 > 1. Create a file named Dockerfile (must be named exactly this, no .txt or any other extensions)
 > 2. In Dockerfile write
+ `FROM ubuntu:latest`
+
+`RUN apt-get update && apt-get install -y git`
+
+`WORKDIR /app`
+
+`RUN git clone https://github.com/sysflow-telemetry/sf-apis`
 
 * https://hub.docker.com/r/sysflowtelemetry/sfnb (work with the data locally)
 * Or Collab: https://github.com/sysflow-telemetry/sf-lab (place the data in google drive)
