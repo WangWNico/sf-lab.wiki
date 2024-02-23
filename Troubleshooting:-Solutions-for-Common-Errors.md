@@ -11,3 +11,6 @@ To resolve this issue, you need to download and install the Microsoft Visual C++
 3. Download the package and run the installer.
 4. Follow the installation instructions provided by the installer.
 5. Once the installation is complete, retry running VirtualBox.
+
+### ERROR: failed to solve: failed to read dockerfile: open Dockerfile: no such file or directory
+
