@@ -30,7 +30,7 @@
 >`RUN git clone https://github.com/sysflow-telemetry/sf-apis`
 
 > 3. Open a terminal and navigate to directory containing Dockerfile
-> 4. Run ` docker buildx build -t sysflow_python_api .` in the terminal where 'sysflow_python_api' can be any descriptive name
+> 4. Run ` docker buildx build -t sysflow_python_api .` in the terminal, 'sysflow_python_api' can be any descriptive name
 
 * https://hub.docker.com/r/sysflowtelemetry/sfnb (work with the data locally)
 * Or Collab: https://github.com/sysflow-telemetry/sf-lab (place the data in google drive)
