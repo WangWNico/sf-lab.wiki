@@ -32,6 +32,7 @@
 `WORKDIR /app`
 
 `RUN git clone https://github.com/sysflow-telemetry/sf-apis`
+> 3. Open a terminal and type ``
 
 * https://hub.docker.com/r/sysflowtelemetry/sfnb (work with the data locally)
 * Or Collab: https://github.com/sysflow-telemetry/sf-lab (place the data in google drive)
