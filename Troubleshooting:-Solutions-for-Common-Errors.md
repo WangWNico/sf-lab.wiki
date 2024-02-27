@@ -40,4 +40,9 @@ Note: This should only be done if you have legitimate control over your system s
 7. To go back to the home directory you can type in `exit` and press enter.
 8. Finally, you can now try to use the sudo command and it should grant you access.
 
+### Empty Jupyter Notebook
+**Description:**
+After typing in the token, the Jupyter Notebook is empty.
 
+**Solution:**
+If on Windows PowerShell the command should be `docker run --rm -d --name sfnb -v ${pwd}/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb` instead of `docker run --rm -d --name sfnb -v $(pwd)/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb`
