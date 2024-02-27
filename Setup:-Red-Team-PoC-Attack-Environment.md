@@ -1,0 +1,24 @@
+Open three terminal windows for:
+- the sf collector
+- PoC attack
+- 
+
+**The Collector**
+Running the following code would start up the sf collector. It is recommended to run the code without the -d to ensure it does not run in the background. Intervals can be adjusted accordingly. In our example, the collector will run every 1 minute or 60 seconds. Results will be outputted to the /mnt/data/ directory. 
+```
+docker run -d --privileged --name sf-collector \
+		    -v /var/run/docker.sock:/host/var/run/docker.sock \
+			-v /dev:/host/dev \
+			-v /proc:/host/proc:ro \
+			-v /boot:/host/boot:ro \
+			-v /lib/modules:/host/lib/modules:ro \
+            -v /usr:/host/usr:ro \
+			-v /etc/:/host/etc:ro \
+			-v /var/lib:/host/var/lib:ro \
+			-v /mnt/data:/mnt/data \
+            -e INTERVAL=60 \
+            -e EXPORTER_ID=${HOSTNAME} \
+            -e OUTPUT=/mnt/data/    \
+            -e FILTER="container.name!=sf-collector and container.name!=sf-processor and container.name!=sf-exporter" \
+            --rm sysflowtelemetry/sf-collector
+```
