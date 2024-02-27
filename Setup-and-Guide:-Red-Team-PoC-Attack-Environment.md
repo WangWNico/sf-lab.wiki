@@ -1,7 +1,6 @@
-Open three terminal windows for:
+Open two terminal windows for:
 - The sf collector
 - PoC attack
-- 
 
 **The Collector**
 <br>
