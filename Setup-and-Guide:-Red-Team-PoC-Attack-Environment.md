@@ -23,3 +23,10 @@ docker run -d --privileged --name sf-collector \
             -e FILTER="container.name!=sf-collector and container.name!=sf-processor and container.name!=sf-exporter" \
             --rm sysflowtelemetry/sf-collector
 ```
+<br>
+**Vulnerable Image Setup**
+<br>
+Look for vulnerable docker images with this link:
+<br>
+https://hub.docker.com/u/vulnerables
+These images will have specific CVE vulnerability that you can use to test vulnerabilities. Make sure that docker is already installed on the machine. Run this code to setup the docker vulnerability environment `docker run --rm -it -p 80:80 vulnerables/phpldapadmin-remote-dump`.
