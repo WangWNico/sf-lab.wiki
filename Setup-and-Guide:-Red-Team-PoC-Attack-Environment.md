@@ -1,5 +1,5 @@
 Open three terminal windows for:
-- the sf collector
+- The sf collector
 - PoC attack
 - 
 
