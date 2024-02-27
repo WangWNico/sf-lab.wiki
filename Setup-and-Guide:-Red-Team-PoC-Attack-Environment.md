@@ -23,7 +23,6 @@ docker run -d --privileged --name sf-collector \
             -e FILTER="container.name!=sf-collector and container.name!=sf-processor and container.name!=sf-exporter" \
             --rm sysflowtelemetry/sf-collector
 ```
-<br>
 **Vulnerable Image Setup**
 <br>
 Look for vulnerable docker images with this link:
