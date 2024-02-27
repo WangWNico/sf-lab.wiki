@@ -4,6 +4,7 @@ Open three terminal windows for:
 - 
 
 **The Collector**
+<br>
 Running the following code would start up the sf collector. It is recommended to run the code without the -d to ensure it does not run in the background. Intervals can be adjusted accordingly. In our example, the collector will run every 1 minute or 60 seconds. Results will be outputted to the /mnt/data/ directory. 
 ```
 docker run -d --privileged --name sf-collector \
