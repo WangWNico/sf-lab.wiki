@@ -45,4 +45,4 @@ Note: This should only be done if you have legitimate control over your system s
 After typing in the token, the Jupyter Notebook is empty.
 
 **Solution:**
-If on Windows PowerShell the command should be `docker run --rm -d --name sfnb -v ${pwd}/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb` instead of `docker run --rm -d --name sfnb -v $(pwd)/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb`
+If on Windows PowerShell the command should be `docker run --rm -d --name sfnb -v ${pwd}/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb` instead of `docker run --rm -d --name sfnb -v $(pwd)/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb` where the only difference is the brackets around pwd.
