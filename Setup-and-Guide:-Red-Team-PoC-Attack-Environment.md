@@ -37,3 +37,5 @@ These images will have specific CVE vulnerability that you can use to test vulne
 To view the SysFlow logs, run the following command:
 <br>
 `sudo docker logs sfnb`
+<br>
+This command will also provide the token to be used on Jupyter.
