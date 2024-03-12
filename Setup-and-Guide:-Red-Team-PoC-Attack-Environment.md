@@ -67,3 +67,4 @@ As the command executes, SysFlow will act as the accounter and log all activitie
 **Side Notes**
 * You may need to add sudo for some commands
 * To view the SysFlow logs and the token, run the following command: `docker logs sfnb`
+* Ensure that the docker server does not die when running the PoC attack
