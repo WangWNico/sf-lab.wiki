@@ -1,6 +1,7 @@
-Open two terminal windows for:
+Open three terminal windows for:
 - The sf collector
-- PoC attack
+- The Docker Vulnerable Image Setup
+- The PoC Attack
 
 **The Collector**
 <br>
