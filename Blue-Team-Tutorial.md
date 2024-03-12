@@ -1,4 +1,4 @@
-Start with the wiki how to run sfnb.
+Start with the wiki [how to use sfnb](https://github.com/WangWNico/sf-lab/wiki/How-to-use-sfnb).
 
 After getting into the jupiter notebook reader, open the file 'AI4Sec2021.ipynb'.
 ![image](https://github.com/WangWNico/sf-lab/assets/144490480/47d682d7-c6a2-4897-baac-8303e68ec97e)
