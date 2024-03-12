@@ -25,17 +25,30 @@ docker run -d --privileged --name sf-collector \
 After the collector setup, you should set up the vulnerable image.
 <br>
 Then, you can run SysFlow using `./scripts/run-sf.sh` and this will provide information stacked into the kernal. It should say that the modul was found and loaded.
+
+
+<br>
+<br>
+
+
 **Vulnerable Image Setup**
 <br>
 Look for vulnerable docker images with this link:
 <br>
 https://hub.docker.com/u/vulnerables
 <br>
-These images will have specific CVE vulnerability that you can use to test vulnerabilities. Make sure that docker is already installed on the machine. Run this code with the appropriate name to setup the docker vulnerability environment 
+These images will have specific CVE vulnerability that you can use to test vulnerabilities. Make sure that docker is already installed on the machine. 
+<br>
+Run this code with the appropriate name to setup the docker vulnerability environment:
 <br>
 `docker run --rm -it -p 80:80 vulnerables/docker-environment-name`
 <br>
 The code may need an extra flag `--name=containerName` to properly direct the command
+
+
+<br>
+<br>
+
 
 **Side Notes**
 * You may need to add sudo for some commands
