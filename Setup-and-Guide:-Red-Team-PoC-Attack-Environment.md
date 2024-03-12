@@ -51,6 +51,18 @@ The code may need an extra flag `--name=containerName` to properly direct the co
 <br>
 
 
+**The Poc Attack**
+In a separate third terminal, you should run the specific commands shown in the docker website of vulnerabilities for the particular vulnerability you have chosen. Ensure that the target is the localhost. 
+<br>
+This will run the payload or exploit the vulnerability.
+<br>
+As the command executes, SysFlow will act as the accounter and log all activities. 
+
+
+<br>
+<br>
+
+
 **Side Notes**
 * You may need to add sudo for some commands
 * To view the SysFlow logs and the token, run the following command: `docker logs sfnb`
