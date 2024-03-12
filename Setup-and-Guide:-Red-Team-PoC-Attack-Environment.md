@@ -69,3 +69,4 @@ As the command executes, SysFlow will act as the accounter and log all activitie
 * To view the SysFlow logs and the token, run the following command: `docker logs sfnb`
 * Ensure that the docker server does not die when running the PoC attack
   * This can be prevented by adding the -z flag to make the server run in the background
+* You can check the traces for SysFlow under `/data/rcos/` or whichever dedicated directory set during the environment setup
