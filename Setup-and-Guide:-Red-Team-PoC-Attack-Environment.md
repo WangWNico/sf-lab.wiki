@@ -31,6 +31,8 @@ https://hub.docker.com/u/vulnerables
 These images will have specific CVE vulnerability that you can use to test vulnerabilities. Make sure that docker is already installed on the machine. Run this code with the appropriate name to setup the docker vulnerability environment 
 <br>
 `docker run --rm -it -p 80:80 vulnerables/docker-environment-name`
+<br>
+The code may need an extra flag `--name=containerName` to properly direct the command
 
 **Side Notes**
 * You may need to add sudo for some commands
