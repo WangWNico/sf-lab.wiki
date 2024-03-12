@@ -31,5 +31,7 @@ https://hub.docker.com/u/vulnerables
 These images will have specific CVE vulnerability that you can use to test vulnerabilities. Make sure that docker is already installed on the machine. Run this code with the appropriate name to setup the docker vulnerability environment `docker run --rm -it -p 80:80 vulnerables/docker-environment-name`
 
 **Side Notes**
+<br>
 To view the SysFlow logs, run the following command:
+<br>
 `sudo docker logs sfnb`
