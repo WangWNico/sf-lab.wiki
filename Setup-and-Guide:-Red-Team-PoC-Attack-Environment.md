@@ -22,6 +22,9 @@ docker run -d --privileged --name sf-collector \
             -e FILTER="container.name!=sf-collector and container.name!=sf-processor and container.name!=sf-exporter" \
             --rm sysflowtelemetry/sf-collector
 ```
+After the collector setup, you should set up the vulnerable image.
+<br>
+Then, you can run SysFlow using `./scripts/run-sf.sh` and this will provide information stacked into the kernal. It should say that the modul was found and loaded.
 **Vulnerable Image Setup**
 <br>
 Look for vulnerable docker images with this link:
