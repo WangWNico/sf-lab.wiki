@@ -46,3 +46,10 @@ After typing in the token, the Jupyter Notebook is empty.
 
 **Solution:**
 If on Windows PowerShell the command should be `docker run --rm -d --name sfnb -v ${pwd}/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb` instead of `docker run --rm -d --name sfnb -v $(pwd)/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb` where the only difference is the brackets around pwd.
+
+### Error: Empty Jupyter Notebook for Mac
+**Description:**
+On Mac, after inputting the token, the jupyter environment is empty.
+
+**Solution:**
+After you have copied the repository, you have you Cd in to the sf-labs directory and emulate rosetta2. The comamnd is `softwareupdate --install-rosetta` After that continue as normal. More in depth steps in the wiki, [here](https://github.com/WangWNico/sf-lab/wiki/How-to-use-sfnb-for-Apple-Silicon-Chips)
