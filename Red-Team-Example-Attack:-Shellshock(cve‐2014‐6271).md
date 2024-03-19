@@ -6,7 +6,7 @@
 
 1. First open four terminal windows.
 2. Now in one of those windows, you will first make sure you have the directory you want to mount the Sysflow Notebook and Sysflow collector. To create that directory, you will do `mkdir -p /directory/folder`, for this example, we will use the /data/rcos directory so the command we will run will be `mkdir -p /data/rcos`. 
-3. Since now that we have the directory we will mount everything to, paste the following command on your command line to run the Sysflow Notebook and press enter.
+3. Since now that we have the directory we will mount everything to, paste the following command on your command line to run the Sysflow Notebook and press enter:
 
 `#!/bin/bash
 sudo docker run --rm -d --name sfnb \
