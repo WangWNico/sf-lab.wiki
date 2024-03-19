@@ -1,6 +1,6 @@
 Attack Background: Shellshock, also known as Bashdoor, represents a group of security vulnerabilities within the extensively utilized Unix Bash shell. The inaugural instance of this vulnerability was revealed on September 24, 2014. Numerous internet-exposed services, including certain web server setups such as Apache, rely on Bash for handling specific requests, thereby enabling potential attackers to exploit vulnerable iterations of Bash for executing arbitrary commands. Such exploitation could lead to unauthorized access to a computer system.
 
-Attack Overview: We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize  
+Attack Overview: We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize how these attacks really happen. 
 
 Instructions:
 
@@ -21,8 +21,9 @@ sudo docker run --rm -d --name sfnb \
     -v /data/rcos:/home/jovyan/work/data/rcos\
     -p 8888:8888 \
     ghcr.io/sysflow-telemetry/sfnb:0.5.1`
-<br>
-NOTE: Where **/data/rcos** is located in the above command, that should be where you put the directory that we created in step 2. 
+<be>
+
+**NOTE: **Where **/data/rcos** is located in the above command, that should be where you put the directory that we created in step 2. 
 
 4. After you run this command you should get something that looks like this:
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/be085680-7591-47bf-a505-d9fadc73deba)
@@ -35,7 +36,7 @@ Now where it says "To access the server, open this file in a browser:" at the bo
 
 6. Now go to another new terminal window and go to this website: https://hub.docker.com/r/vulnerables/cve-2014-6271. This is where you will find the attack itself and some of the commands we will be using in this demo.
 
-7. After visiting the website, we will get the first command they provide, which is to run the environment for the attack. We will edit the following command `docker run --rm -it -p 8080:80 vulnerables/cve-2014-6271` by including a `-d` to allow the environment for the attack to run on the background and a `--name=attack` to give this container the name attack, in order to make it easier for Sysflow to monitor this container. The new command should be: `docker run --rm -it -d --name=attack -p 8080:80 vulnerables/cve-2014-6271` Copy and paste this command into your command line and press enter.
+7. After visiting the website, we will get the first command they provide, which is to run the environment for the attack. We will edit the following command `docker run --rm -it -p 8080:80 vulnerables/cve-2014-6271` by including a `-d` to allow the environment for the attack to run on the background and a `--name=attack` to give this container the name attack, to make it easier for Sysflow to monitor this container. The new command should be: `docker run --rm -it -d --name=attack -p 8080:80 vulnerables/cve-2014-6271` Copy and paste this command into your command line and press enter.
 You should see something like this: 
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/b3835c9a-c296-4b2a-b57f-4f08f01b670a)
 You can run the command `sudo docker ps` to see if your container is running.
@@ -61,7 +62,8 @@ You can run the command `sudo docker ps` to see if your container is running.
     -e FALCO_BPF_PROBE="" \
     -e FILTER="container.name=attack" \
     --rm sysflowtelemetry/sf-collector:0.6.0`
-NOTE: Make sure
+
+**NOTE:** Make sure that wherever you see **/data/rcos** or **/data**, you need to modify with the name of the directory we created in step 2, which in this case is `/data/rcos`.
 To know that Sysflow is running successfully, you should see this screen.
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/cdd96950-6564-4ffc-a29f-96d4e3fcb6ae)
 
@@ -70,5 +72,5 @@ To know that Sysflow is running successfully, you should see this screen.
 
 10. Since the attack has been done, you can go into the Sysflow collector page and press the commands `CTRL + C` to stop Sysflow from monitoring the attack container.
 
-11. Finally, if you go into the Sysflow Jupyter notebook, you should have some Sysflow traces into your folder, in this case since the directory I mounted everything to is `/data/rcos`, the traces are in my `rcos` folder.
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/1911c48a-1e6c-41f0-a924-1f684dfb99a6)
+11. Finally, if you go into the Sysflow Jupyter notebook, you should have some Sysflow traces in your folder which is in the left of the picture below, in this case since the directory I mounted everything to is `/data/rcos`, the traces are in my `rcos` folder. 
+![image](https://github.com/WangWNico/sf-lab/assets/156352293/d5151e79-1875-4f97-b429-d3e53f95c464)
