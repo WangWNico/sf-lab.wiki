@@ -56,6 +56,9 @@ After you have copied the repository, you have you Cd in to the sf-labs director
 
 ### Error: Runtime exception caught in main loop: Kernel module falco is not loaded. Error Code: 6
 
+![image](https://github.com/WangWNico/sf-lab/assets/149893718/e6392b24-f921-47c5-ab84-a52b61fa29e1)
+
+
 **Description:**
 While trying to run the SysFlow collector, this error prevented the collector from starting 
 
