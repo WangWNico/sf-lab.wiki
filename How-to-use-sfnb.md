@@ -4,7 +4,10 @@ The following command shows how to run sfnb.
 
 To mount example notebooks and data files into Jupyter's work directory, git clone this repository locally, cd into it, and run:
 
+**If on Linux, run:**
 `docker run --rm -d --name sfnb -v $(pwd)/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb`
+**Otherwise, if you are on Windows Powershell, run:**
+`docker run --rm -d --name sfnb -v ${pwd}/pynb:/home/jovyan/work -p 8888:8888 sysflowtelemetry/sfnb`
 
 Then, open a web browser and point it to http://localhost:8888 (alternatively, the remote server name or IP where the notebook is hosted). To obtain the notebook authentication token, run  `docker logs sfnb`.
 
