@@ -1,4 +1,4 @@
-Here are some common commands used in IBM Sysflow or general commands that are needed to traverse through this project:\
+Here are some common commands used in IBM Sysflow or general commands that are needed to traverse through this project (and commands that have been used in the meeting recording):
 ### 1. **Docker:**
 **docker ps:** This command lists all running Docker containers.\
 **Example:** docker ps\
