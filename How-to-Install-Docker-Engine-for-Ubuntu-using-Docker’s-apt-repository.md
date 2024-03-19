@@ -16,7 +16,7 @@ sudo apt-get update`<br>
 
 6. After running all of these commands, you will need to type in the following command to install the docker packages: 
 `sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
-<br>
+
 7. Now verify the docker engine installation by running the command, which will give you a welcome page:
 `sudo docker run hello-world`
 
