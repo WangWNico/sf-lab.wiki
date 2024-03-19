@@ -1,7 +1,7 @@
 The team lead is responsible for planning tasks, tracking and summarizing progress, setting up and moderating meetings, etc. (you can even play rotations)
 
 The red team is responsible for data collection: running attack scenarios on Linux VM and collecting SysFlow traces.
-The red team is representative of the offensive side of cybersecurity. The goal of the red team would be to simulate attacks on the organization's systems, networks, and applications, just like real-world cyber adversaries would. The red team uses techniques such as penetration testing, social engineering, and vulnerability exploitation, which consequently identifies weaknesses in the organization's defenses. **(For RCOS, we are only focusing on Penetration Testing since we do not have to capability to do Social Engineering or Physical Security Testing)** \ 
+The red team is representative of the offensive side of cybersecurity. The goal of the red team would be to simulate attacks on the organization's systems, networks, and applications, just like real-world cyber adversaries would. The red team uses techniques such as penetration testing, social engineering, and vulnerability exploitation, which consequently identifies weaknesses in the organization's defenses. **(For RCOS, we are only focusing on Penetration Testing since we do not have to capability to do Social Engineering or Physical Security Testing)**\
 **Red team activities often include:**
 * Penetration testing: Attempting to exploit vulnerabilities to gain unauthorized access to systems.
 * Social engineering: Manipulating individuals within the organization to divulge sensitive information or perform actions that compromise security.
