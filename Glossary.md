@@ -38,7 +38,7 @@ By capturing and analyzing traces, IBM SysFlow is able to gain valuable insights
 
 <span style="font-size: 20px;">**Blue Team:**</span> These are the good guys who work to defend a computer system against attacks. They're like the protectors of the system.
 
-**(You can find more information on Red team and Blue team on the wiki: "Roles: Blue Team and Red Team".**
+**(You can find more information on Red team and Blue team on the wiki: "Roles: Blue Team and Red Team")**
 
 <span style="font-size: 20px;">**Incident Response:**</span> This is like a plan for what to do if something bad happens to a computer system. It's about reacting quickly and effectively to fix the problem and make sure it doesn't happen again.
 
