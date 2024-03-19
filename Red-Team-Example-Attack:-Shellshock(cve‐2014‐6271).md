@@ -72,5 +72,5 @@ To know that Sysflow is running successfully, you should see this screen.
 
 10. Since the attack has been done, you can go into the Sysflow collector page and press the commands `CTRL + C` to stop Sysflow from monitoring the attack container.
 
-11. Finally, if you go into the Sysflow Jupyter notebook, you should have some Sysflow traces in your folder which is in the left of the picture below, in this case since the directory I mounted everything to is `/data/rcos`, the traces are in my `rcos` folder. 
+11. Finally, if you go into the Sysflow Jupyter notebook, you should have some Sysflow traces in your folder which is in the left of the picture below, in this case since the directory we mounted everything to is `/data/rcos`, the traces are in the`rcos` folder. 
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/d5151e79-1875-4f97-b429-d3e53f95c464)
