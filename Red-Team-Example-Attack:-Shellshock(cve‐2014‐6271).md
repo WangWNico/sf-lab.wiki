@@ -1,8 +1,8 @@
-Attack Background: Shellshock, also known as Bashdoor, represents a group of security vulnerabilities within the extensively utilized Unix Bash shell. The inaugural instance of this vulnerability was revealed on September 24, 2014. Numerous internet-exposed services, including certain web server setups such as Apache, rely on Bash for handling specific requests, thereby enabling potential attackers to exploit vulnerable iterations of Bash for executing arbitrary commands. Such exploitation could lead to unauthorized access to a computer system.
+**Attack Background:** Shellshock, also known as Bashdoor, represents a group of security vulnerabilities within the extensively utilized Unix Bash shell. The inaugural instance of this vulnerability was revealed on September 24, 2014. Numerous internet-exposed services, including certain web server setups such as Apache, rely on Bash for handling specific requests, thereby enabling potential attackers to exploit vulnerable iterations of Bash for executing arbitrary commands. Such exploitation could lead to unauthorized access to a computer system.
 
-Attack Overview: We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize how these attacks really happen. 
+**Attack Overview:** We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize how these attacks really happen. 
 
-Instructions:
+**Instructions:**
 
 1. First open four terminal windows.
 2. Now in one of those windows, you will first make sure you have the directory you want to mount the Sysflow Notebook and Sysflow collector. To create that directory, you will do `mkdir -p /directory/folder`, for this example, we will use the /data/rcos directory so the command we will run will be `mkdir -p /data/rcos`. 
