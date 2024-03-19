@@ -53,3 +53,59 @@ On Mac, after inputting the token, the jupyter environment is empty.
 
 **Solution:**
 After you have copied the repository, you have you Cd in to the sf-labs directory and emulate rosetta2. The comamnd is `softwareupdate --install-rosetta` After that continue as normal. More in depth steps in the wiki, [here](https://github.com/WangWNico/sf-lab/wiki/How-to-use-sfnb-for-Apple-Silicon-Chips)
+
+### Error: Runtime exception caught in main loop: Kernel module falco is not loaded. Error Code: 6
+
+**Description:**
+While trying to run the SysFlow collector, this error prevented the collector from starting 
+
+**Solution:**
+1. Install the kernel headers using this command: `sudo apt-get install linux-headers-$(uname -r)`
+2. In this script for running the SysFlow collector:
+
+DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
+sudo docker run \
+    --privileged \
+    --name=collector \
+    -v /var/run/docker.sock:/host/var/run/docker.sock \
+    -v /dev:/host/dev \
+        -v /proc:/host/proc:ro \
+        -v /boot:/host/boot:ro \
+        -v /lib/modules:/host/lib/modules:ro \
+    -v /usr:/host/usr:ro \
+        -v /etc/:/host/etc:ro \
+        -v /var/lib:/host/var/lib:ro \
+    -v /data/rcos:/data \
+    -e EXPORTER_ID=${HOSTNAME} \
+    -e OUTPUT=/data/ \
+    -e INTERVAL=30 \
+    -e FILTER="container.name=httpd" \
+    --rm sysflowtelemetry/sf-collector:0.6.0
+
+Add a new line above the FILTER line and insert `-e FALCO_BPF_PROBE="" \` 
+<br>
+The new command should look like this:
+
+DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )  
+sudo docker run \  
+    --privileged \  
+    --name=collector \  
+    -v /var/run/docker.sock:/host/var/run/docker.sock \  
+    -v /dev:/host/dev \
+        -v /proc:/host/proc:ro \
+        -v /boot:/host/boot:ro \
+        -v /lib/modules:/host/lib/modules:ro \
+    -v /usr:/host/usr:ro \
+        -v /etc/:/host/etc:ro \
+        -v /var/lib:/host/var/lib:ro \
+    -v /data/rcos:/data \
+    -e EXPORTER_ID=${HOSTNAME} \
+    -e OUTPUT=/data/ \
+    -e INTERVAL=30 \
+    -e FALCO_BPF_PROBE="" \
+    -e FILTER="container.name=httpd" \
+    --rm sysflowtelemetry/sf-collector:0.6.0
+
+Run the command again after these two changes and if the SysFlow collector starts successfully, it should look like this:
+
+![image](https://github.com/WangWNico/sf-lab/assets/149893718/0f0be809-1063-4197-b62c-605874d8da94)
