@@ -7,3 +7,4 @@ Where it says `apache = Graphlet('data/samples/shellshock.sf', defs=['policies/t
 
 ### Shellshock.sf
 ![image](https://github.com/WangWNico/sf-lab/assets/146199594/e1c16c88-970f-484f-91da-a410790d040e)
+The above image demonstrates how Syflow recognizes the Shellshock attack. 
