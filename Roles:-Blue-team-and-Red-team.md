@@ -32,7 +32,7 @@ The blue team, on the other hand, is representative of the defensive side of cyb
 * Vulnerability management: Identifying and patching vulnerabilities in systems and applications to reduce the attack surface.
 The blue team works collaboratively with the Red Team to strengthen the organization's security defenses, mitigate risks, and therefore, minimize the impact of security incidents.
 
-From a Blue Team perspective, defending against the Shellshock attack involves:
+From a Blue Team perspective, defending against an attack involves:
 - Vulnerability Management: Identify systems running vulnerable versions of Bash and patch or mitigate the vulnerability promptly.
 - Intrusion Detection and Prevention: Implement monitoring systems to detect suspicious activities, such as unexpected command executions or abnormal HTTP requests, which could indicate exploitation attempts.
 - Endpoint Security: Deploy endpoint protection solutions that can detect and block malicious payloads attempting to exploit the vulnerability.
