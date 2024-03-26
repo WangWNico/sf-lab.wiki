@@ -67,10 +67,12 @@ As the command executes, SysFlow will act as the accounter and log all activitie
 <br>
 After SysFlow collects the traces, the track number for the trace should be stored in the dedicated directory set during the docker setup phase.
 <br>
-In order to view the results of the traces, run the following command and replaces <trace> with the assigned track number.
+In order to view the results of the traces, run the following command and replaces <trace> with the assigned track number:
 <br>
 `docker run --rm -v /mnt/data:/mnt/data sysflowtelemetry/sysprint /mnt/data/<trace>`
 <br>
+<br>
+![image](https://github.com/WangWNico/sf-lab/assets/51857894/68cf20c4-b2b7-4eb5-b2b6-72c6b9be9888)
 <br>
 Note: In the case that traces are unavailable, there may be issues related to the filter. Review the filter and make sure all proper datas are being caught.
 
