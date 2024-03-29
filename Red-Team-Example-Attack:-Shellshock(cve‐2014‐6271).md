@@ -60,7 +60,7 @@ You can run the command `sudo docker ps` to see if your container is running.
     -e OUTPUT=/data/ \
     -e INTERVAL=360 \
     -e FALCO_BPF_PROBE="" \
-    -e FILTER="container.name=attack" \
+    -e FILTER=container.name=attack \
     --rm sysflowtelemetry/sf-collector:0.6.0`
 
 **NOTE:** Make sure that wherever you see **/data/rcos** or **/data**, you need to modify with the name of the directory we created in step 2, which in this case is `/data/rcos`.
