@@ -1,0 +1,1 @@
+After receiving the attack file from the Red Team, the Blue Team put the the trace in AI4SEC2021.pynb Notebook to analyze.
