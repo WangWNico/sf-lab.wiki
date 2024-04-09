@@ -24,8 +24,7 @@ A typical red team operation follows the following procedural steps:
 <br>
 <br>
 
-The blue team is responsible for data analytics and visualization: developing analytics and visualization for threat hunting, to show how you can quickly uncover the attacks recorded by the data collection team.
-The blue team, on the other hand, is representative of the defensive side of cybersecurity. The role of the Blue Team is to defend the organization's systems, networks, and data against cyber threats. Blue teams need to use various tools, technologies, and processes to detect, prevent, and respond to  any security incidents. \
+The blue team is responsible for data analytics and visualization: developing analytics and visualization for threat hunting, to show how you can quickly uncover the attacks recorded by the data collection team. They are representative of the defensive side of cybersecurity. The role of the Blue Team is to defend the organization's systems, networks, and data against cyber threats. Blue teams need to use various tools, technologies, and processes to detect, prevent, and respond to  any security incidents. \
 **Blue team activities often include:**
 * Security monitoring: Continuously monitoring systems and networks for signs of suspicious activity or potential security breaches.
 * Incident response: Developing and implementing procedures to respond to security incidents in a timely and effective manner.
