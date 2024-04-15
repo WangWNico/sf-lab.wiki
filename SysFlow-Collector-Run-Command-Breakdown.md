@@ -35,5 +35,7 @@ sudo docker run \
 
 `-e`: This flag is to set environment variables in the container you are running. To set those environment variables, first begin with the `-e` flag or the equivalent flags: `–env or –env-file`. Then the formatting for the whole docker run environment variable is as follows: `$  docker run --env VAR1=value1 --env VAR2=value2`, which defines the variable and its value while running the container. Using environment variables allows you to configure and customize Docker containers, providing flexibility, security, and compatibility as its benefits.
 
+`--rm flag` tells docker to automatically remove the container once the container stops running. This can help in cleaning up containers that are not needed and utilizing unnecessary space in your storage. In this case, docker is making sure that the SysFlow collector container finishes its task and removes it from the system.
+
 These flags are common in Docker commands and are used to configure various aspects of container behavior (environment variables and volume mounts). They provide flexibility in how containers interact with their environment and the host system.
 
