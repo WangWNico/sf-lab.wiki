@@ -11,4 +11,4 @@ The above image demonstrates how Sysflow recognizes the Shellshock attack. The S
 
 ### Apache.sf
 ![image](https://github.com/WangWNico/sf-lab/assets/146199594/a6eb4d47-b989-4d08-b0d2-62d201fdae52)
-
+Apache.sf run the the Log4j attack on Sysflow and the above image is the attack trace that is found. The Apache vulnerability and attack has the highest score possible, a 10/10 by the Common Vulnerability Scoring System. This image shows how 
