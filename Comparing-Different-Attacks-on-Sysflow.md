@@ -15,4 +15,4 @@ Apache.sf runs on Sysflow and the above image is the attack trace that is found.
 
 ### Tcp.sf
 ![image](https://github.com/WangWNico/sf-lab/assets/146199594/68230669-7394-4b1e-8558-0870b6c5ee00)
-
+TCP stands for Transmission Control Protocol and tcp.sf is the execution of the attack to take advantage of TCP's vulnerability that allows remote attackers to terminate network sessions. In the trace above the attack is accessing the server and clients as the vulnerability allows them to do so.
