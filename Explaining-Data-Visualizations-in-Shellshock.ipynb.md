@@ -10,4 +10,4 @@ This visualization allows users to see what area of data and infrastructure have
 
 **Parent and Child Visualization**
 ![image](https://github.com/WangWNico/sf-lab/assets/146199594/c87a91de-9608-478b-a657-43378722b09e)
-The above visualization shows what areas were accessed by the attacker and how access to parents nodes that represent processes allow for unauthorized access to respective child nodes. 
+The above visualization shows what areas were accessed by the attacker and how access to parents nodes that represent processes allow for unauthorized access to respective child nodes. As is seen in the analytic above, access to /usr/sbin/apache2 causes its many sub-processes to be vulnerable as well.
