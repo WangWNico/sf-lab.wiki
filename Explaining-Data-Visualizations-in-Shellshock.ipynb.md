@@ -9,3 +9,4 @@ The above image represents the trace of the Shellshock.sf attack on Sysflow. Thi
 This visualization allows users to see what area of data and infrastructure have been impacted in a more compressed visual. If you drag your mouse over certain areas you can also see a more detailed description of what elements have been compromised.
 
 **Parent and Child Visualization**
+![image](https://github.com/WangWNico/sf-lab/assets/146199594/c87a91de-9608-478b-a657-43378722b09e)
