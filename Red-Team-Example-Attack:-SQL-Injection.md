@@ -49,7 +49,7 @@ sudo docker run --rm -d --name sfnb \
     ghcr.io/sysflow-telemetry/sfnb:0.5.1`
 <be>
 
-**NOTE: **Where **/data/rcos** is located in the above command, that should be where you put the directory that we created in step 2. 
+**NOTE: **Where **/data/rcos** is located in the above command, that should be where you put the directory that we created in step 6. 
 
 8. After you run this command you should get something that looks like this:
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/be085680-7591-47bf-a505-d9fadc73deba)
@@ -82,7 +82,7 @@ Now we will run the Sysflow collector and modify the filter tag `-e FILTER="" \`
     -e FILTER=container.name= attack \
     --rm sysflowtelemetry/sf-collector:0.6.0`
 
-**NOTE:** Make sure that wherever you see **/data/rcos** or **/data**, you need to modify with the name of the directory we created in step 2, which in this case is `/data/rcos`.
+**NOTE:** Make sure that wherever you see **/data/rcos** or **/data**, you need to modify with the name of the directory we created in step 6, which in this case is `/data/rcos`.
 To know that Sysflow is running successfully, you should see this screen.
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/cdd96950-6564-4ffc-a29f-96d4e3fcb6ae)
 
