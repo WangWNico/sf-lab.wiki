@@ -27,3 +27,6 @@ Here are activities that can be run within SysFlow:
 <b>Network Flows and Events:</b> Sysflow also monitors network activity, keeping tabs on data going in and out of the computer.
 
 The object relational format helps organize more complex data which could be related to system events, processes, files, and more, into a structured format. As a result making it easier to manage and analyze the data efficiently.
+
+<img width="1020" alt="Screenshot 2024-04-24 at 11 46 59 PM" src="https://github.com/WangWNico/sf-lab/assets/123707631/02fea66b-e8e9-491f-9191-1601322803ed">
+Here is a graph demonstrating the role Sysflow plays in the conflict between an attacker and a threat hunter. 
