@@ -1,6 +1,6 @@
-**Attack Background:** Before 7.3 OpenSSH does not limit password lengths for password authentication, which allows remote attackers to cause a denial of service (crypt CPU consumption) via a long string. This bug resides in auth-passwd.c in auth_password function. Attackers can exploit this issue to cause the application to enter an infinite loop and consume excessive CPU resources, resulting in denial-of-service conditions.
+**Attack Background:** OpenSSH is a widely used open-source implementation of the SSH (Secure Shell) protocol suite, providing secure remote access to systems over a network. Before its 7.3 version, OpenSSH did not limit password lengths for password authentication, which allowed remote attackers to cause a denial of service (crypt CPU consumption) via a long string. This bug resides in auth-passwd.c in auth_password function and attackers were able to exploit this issue to create an infinite loop and consume excessive CPU resources, resulting in denial-of-service error, crashing the whole server.
 
-**Attack Overview:** We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize how this attack happened.
+**Attack Overview:** We will utilize the Sysflow Notebook and the Sysflow collector to identify the Denial of Service (DOS) attack on our machine and collect traces so we can create graphlets to visualize how this attack happened.
 
 **Requirements:** Docker Engine, [exploit-CVE-2016-6515](https://github.com/opsxcq/exploit-CVE-2016-6515) Repository, Nodejs, NPM, Sysflow Notebook, and Sysflow Collector 
 
