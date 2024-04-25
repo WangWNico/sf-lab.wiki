@@ -1,4 +1,4 @@
-**Attack Background:** SQL Injections are one of the most common web attacks out there. It uses SQL statements (a programming language to manage data in relational databases) to access data that was not intended to be displayed, which can include sensitive company data, user lists, private customer details, and others. SQL injection occurs when a web application accepts malicious user input and uses it as part of an SQL statement to query a database, making it possible to steal from, destroy, or overtake the database. As an example of how devastating an SQL Injection can be, in 2013 Target Corporation suffered an SQL Injection attack that resulted in the theft of sensitive information such as credit card numbers and personal data of over 40 million customers in just one go.
+**Attack Background:** SQL Injections are one of the most common web attacks out there. It uses SQL statements (a programming language to manage data in relational databases) to access data that was not intended to be displayed, which can include sensitive company data, user lists, private customer details, and others. SQL injection occurs when a web application accepts malicious user input and uses it as part of an SQL statement to query a database, making it possible to steal from, destroy, or overtake the database. As an example of how devastating an SQL Injection can be in 2013 Target Corporation suffered an SQL Injection attack that resulted in the theft of sensitive information such as credit card numbers and personal data of over 40 million customers in just one go.
 
 **Attack Overview:** We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize how this attack happened.
 
@@ -24,7 +24,7 @@ Now type in `sudo docker images` to make sure you got the mamashop image created
 
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/70f16d05-3514-4dc3-8665-7ff35e0e9900)
 
-To make sure we have our vulnerable environment up and running, go to your browser, type in `http://localhost:8000/` and hit enter to go to the VulnerableMamaShop vulnerable website, made for SQL injections. You should see this page
+To make sure we have our vulnerable environment up and running, go to your browser, type in `http://localhost:8000/` and hit enter to go to the VulnerableMamaShop vulnerable website, made for SQL injections. You should see this page:
 
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/697ee141-1ca7-4da8-b397-2d9643d8bc6f)
 
@@ -88,8 +88,10 @@ To know that Sysflow is running successfully, you should see this screen.
 
 10. Back to the SQL Injection, we will use the provided script by VulnerableMamaShop to steal customers' names and emails from the database. To run the script type in `python3 sql-inject.py localhost:8000` and hit enter. After doing that you should get this message: 
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/8ce852d5-da95-4b85-81f0-6ab36976295d)
+
 Most importantly this part of the message:
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/5e5be580-1d53-4f14-a49b-2a59e75c402e)
+
 Where you can see that information from the table has been dumped, showing that the SQL was indeed effective!
 
 11. Since the attack has been done, you can go into the Sysflow collector page and press the commands `CTRL + C` to stop Sysflow from monitoring the attack container, and go into the VulnerableMamaShop terminal and also press the commands `CTRL + C` to end the server.
