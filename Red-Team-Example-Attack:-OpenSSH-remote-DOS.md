@@ -2,33 +2,20 @@
 
 **Attack Overview:** We will utilize the Sysflow Notebook and the Sysflow collector to identify the attack on our machine and collect traces so we can create graphlets to visualize how this attack happened.
 
-**Requirements:** Docker Engine, [exploit-CVE-2016-6515](https://github.com/opsxcq/exploit-CVE-2016-6515) Repository, Nodejs, Sysflow Notebook, and Sysflow Collector 
+**Requirements:** Docker Engine, [exploit-CVE-2016-6515](https://github.com/opsxcq/exploit-CVE-2016-6515) Repository, Nodejs, NPM, Sysflow Notebook, and Sysflow Collector 
 
 **Instructions:**
 
-1. Install Nodejs in your command line if you haven't already. To do this type in the command line `sudo apt install nodejs`. Along with NodeJs, install `npm` by typing in the command line `sudo apt install npm ` and clicking on, which stands for Node Package Manager (NPM) and it works with NodeJs to give Nodejs more packages.
+1. Install Nodejs in your command line if you haven't already. To do this type in the command line `sudo apt install nodejs` and hit enter. Along with NodeJs, install `npm` by typing in the command line `sudo apt install npm ` and hitting enter. NPM stands for Node Package Manager (NPM) and its purpose is to give Nodejs more packages.
 
-2. After that's done, we go into the 
+2. After that's done, we go into the repository [exploit-CVE-2016-6515](https://github.com/opsxcq/exploit-CVE-2016-6515) click on code to get the link to copy. Then we go to our command lines, type in `cd` so we can clone the directory into our root folder and clone the repository into our machines by typing into our command line: `git clone https://github.com/opsxcq/exploit-CVE-2016-6515` and hitting enter. 
 
-4. After successfully cloning the repository on your machine, type in `cd VulnerableMamaShop` and then hit `enter`. You are now inside the VulnerableMamaShop directory, and you will type in `sudo docker build -t mamashop .` and hit enter to build the VulnerableMamaShop image.
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/95b8195d-d24c-4cc2-82eb-dc1b3c5a719c)
-Now type in `sudo docker images` to make sure you got the mamashop image created successfully. When doing that and hitting enter, you will see:
+3. Next, we have to set up the vulnerable environment. So we go back into the GitHub repository, and get the docker run command: `docker run --rm -it -p 8022:22 vulnerables/cve-2016-6515`. From there, before we run the command on the command line, we will add a `--name= attack` to it, so the Sysflow collector can track this container. The new command will look like: `docker run --rm -it --name= attack -p 8022:22 vulnerables/cve-2016-6515`. After the modifications, we can copy and paste the command into the command line and hit enter. This is how it will look like:
+![image](https://github.com/WangWNico/sf-lab/assets/149893718/51ec3438-6d2c-47ef-b09a-a42db046bd14)
 
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/24bc4af4-f4dc-4498-9bc3-4df7d367449b)
+4. Before performing the attack, we need to make sure that the Sysflow Notebook and the Sysflow Collector are both up. First open 3 terminal windows. Now in one of those windows, you will first make sure you have the directory you want to mount the Sysflow Notebook and Sysflow collector. To create that directory, you will do `mkdir -p /directory/folder`, for this example, we will use the /data/rcos directory so the command we will run will be `mkdir -p /data/rcos`. 
 
-5. Our next step is to create the docker vulnerable environment from the mama shop image we just created, and to do this we type in `sudo docker run -it --name=attack --rm -p 8000:80 mamashop` and hit enter. You should get this message if everything was successful:
-
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/70f16d05-3514-4dc3-8665-7ff35e0e9900)
-
-To make sure we have our vulnerable environment up and running, go to your browser, type in `http://localhost:8000/` and hit enter to go to the VulnerableMamaShop vulnerable website, made for SQL injections. You should see this page
-
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/697ee141-1ca7-4da8-b397-2d9643d8bc6f)
-
-This website has other pages such as login, category of items on sale, and an about page. For this demo, we will focus on the injection from the home page. 
-
-6. Before we run the SQL Injection attack, we need to make sure that the Sysflow Notebook and the Sysflow Collector are both up. First open four terminal windows. Now in one of those windows, you will first make sure you have the directory you want to mount the Sysflow Notebook and Sysflow collector. To create that directory, you will do `mkdir -p /directory/folder`, for this example, we will use the /data/rcos directory so the command we will run will be `mkdir -p /data/rcos`. 
-
-7. Since now that we have the directory we will mount everything to, paste the following command on your command line to run the Sysflow Notebook and press enter:
+5. Since now that we have the directory we will mount everything to, paste the following command on your command line to run the Sysflow Notebook and press enter:
 
 `#!/bin/bash
 sudo docker run --rm -d --name sfnb \
@@ -45,12 +32,12 @@ sudo docker run --rm -d --name sfnb \
     ghcr.io/sysflow-telemetry/sfnb:0.5.1`
 <be>
 
-**NOTE: **Where **/data/rcos** is located in the above command, that should be where you put the directory that we created in step 2. 
+**NOTE: **Where **/data/rcos** is located in the above command, that should be where you put the directory that we created in step 4. 
 
-8. After you run this command you should get something that looks like this:
+6. After you run this command you should get something that looks like this:
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/be085680-7591-47bf-a505-d9fadc73deba)
 
-9. To make sure our Sysflow notebook is running successfully, we need to type in the following command in our command line:
+7. To make sure our Sysflow notebook is running successfully, we need to type in the following command in our command line:
 `sudo docker logs sfnb` 
 This will give us a page that looks like:
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/82c3dc42-b11c-4a52-8feb-b272ca286dc7)
@@ -78,19 +65,15 @@ Now we will run the Sysflow collector and modify the filter tag `-e FILTER="" \`
     -e FILTER=container.name= attack \
     --rm sysflowtelemetry/sf-collector:0.6.0`
 
-**NOTE:** Make sure that wherever you see **/data/rcos** or **/data**, you need to modify with the name of the directory we created in step 2, which in this case is `/data/rcos`.
+**NOTE:** Make sure that wherever you see **/data/rcos** or **/data**, you need to modify with the name of the directory we created in step 4, which in this case is `/data/rcos`.
 To know that Sysflow is running successfully, you should see this screen.
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/cdd96950-6564-4ffc-a29f-96d4e3fcb6ae)
 
-10. Back to the SQL Injection, we will use the provided script by VulnerableMamaShop to steal customers' names and emails from the database. To run the script type in `python3 sql-inject.py localhost:8000` and hit enter. After doing that you should get this message: 
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/8ce852d5-da95-4b85-81f0-6ab36976295d)
-Most importantly this part of the message:
-![image](https://github.com/WangWNico/sf-lab/assets/156352293/5e5be580-1d53-4f14-a49b-2a59e75c402e)
-Where you can see that information from the table has been dumped, showing that the SQL was indeed effective!
+8. Back to the attack, we will now run the exploit by going into the repository that we cloned, typing in `cd exploit-CVE-2016-6515` and then running the exploit`./exploit.js -h localhost -p 8022 -u root -i 100`. We should now get a page that doesn't let us do anything as we've just crashed the server using the exploit.
 
-11. Since the attack has been done, you can go into the Sysflow collector page and press the commands `CTRL + C` to stop Sysflow from monitoring the attack container, and go into the VulnerableMamaShop terminal and also press the commands `CTRL + C` to end the server.
+9. Now that we've completed the attack, you can go ahead into the Sysflow collector page and press the commands `CTRL + C` to stop Sysflow from monitoring the attack container.
 
-12. Finally, if you go into the Sysflow Jupyter notebook, you should have some Sysflow traces in your folder which is on the left of the picture below, in this case since the directory we mounted everything to is `/data/rcos`, the traces are in the`rcos` folder. 
+10. Finally, if you go into the Sysflow Jupyter notebook, you should have some Sysflow traces in your folder which is on the left of the picture below, in this case since the directory we mounted everything to is `/data/rcos`, the traces are in the`rcos` folder. 
 ![image](https://github.com/WangWNico/sf-lab/assets/156352293/d5151e79-1875-4f97-b429-d3e53f95c464)
 
 
