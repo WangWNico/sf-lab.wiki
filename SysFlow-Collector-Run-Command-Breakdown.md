@@ -1,4 +1,4 @@
-This is the command to run the sysflow collector from the sf-lab scripts:
+This is the command to run the SysFlow collector from the sf-lab scripts:
 
 sudo docker run \
 	--privileged \
@@ -34,11 +34,18 @@ sudo docker run \
 - `z`: indicates that the bind mount content is shared among multiple containers. This affects the file/directory on the host machine itself (outside Docker).
 - `Z`: indicates that the bind mount content is private and unshared. This affects the file/directory on the host machine itself (outside Docker).
 
-Important volume mounts for the Sysflow Collector container:
+Important volume mounts for the SysFlow Collector container:
+- `-v /etc/:/host/etc:ro` - This volume mount shares the /etc directory from the host machine with the container in read-only mode. The /etc directory contains system configuration files.
 - `-v /data/rcos:/data \` - This line **mounts** the `/data/rcos` directory from our local machine onto the `/data` directory inside the container.
 
 `-e`: This flag is to set simple environment variables in the container you are running. Equivalent flags that can be used are: `--env` or `--env-file`. The formatting for the whole docker run environment variable is as follows: 
-- `$  docker run -e MYVAR --env VAR1=value1 --env VAR2=value2` - this defines the variable and its value while running the container. Using environment variables allows you to configure and customize Docker containers, providing flexibility, security, and compatibility as its benefits.
+- `docker run -e MYVAR --env VAR1=value1 --env VAR2=value2` - this defines the variable and its value while running the container. Using environment variables allows you to configure and customize Docker containers, providing flexibility, security, and compatibility as its benefits. They control various aspects of the container's behavior. 
+
+Important environment variable initializations for the SysFlow Collector container:
+- `EXPORTER_ID=${HOSTNAME}` - This variable identifies the source of data being processed in the container. It is being assigned to the value of the `HOSTNAME` environmental variable by using Bash variable substitution of the form: `${var1}`. The `HOSTNAME` typically holds the hostname name of the host machine.  
+- `OUTPUT=/data/` - This variable sets the container's `OUTPUT' environment variable to be `/data` which the container uses to know which directory to store the collector traces in.
+- `INTERVAL=60` - This flag sets the interval time (in seconds) between capture events while the SysFlow collector is collecting traces. For example, when the `INTERVAL` variable is set to 60, then a new SysFlow trace will be generated every 60 seconds. Each trace spans 60 seconds. 
+- `FILTER="container.name=httpd"` - This variable sets a filter for the specific container that the SysFlow collector will be monitoring. The name of the container set in `"container.name=httpd"` will be used when opening a vulnerability for an exploit, to pinpoint where the attack will occur, and reduce the size of the trace to get only the information we want. 
 
 `--rm flag` tells docker to automatically remove the container once the container stops running. This can help in cleaning up containers that are not needed and utilizing unnecessary space in your storage. In this case, docker is making sure that the SysFlow collector container finishes its task and removes it from the system.
 
