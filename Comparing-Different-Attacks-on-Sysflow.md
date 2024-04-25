@@ -11,7 +11,7 @@ The above image demonstrates how Sysflow recognizes the Shellshock attack. The S
 
 ### Apache.sf
 ![image](https://github.com/WangWNico/sf-lab/assets/146199594/a6eb4d47-b989-4d08-b0d2-62d201fdae52)
-Apache.sf runs on Sysflow and the above image is the attack trace that is found. The Apache vulnerability and attack has the highest score possible, a 10/10 by the Common Vulnerability Scoring System. The attack works by including untrusted data in the logged message where an attacker can then establish a connection to a malicious server.
+Apache.sf runs on Sysflow and the above image is the attack trace that is found. The Apache vulnerability and attack has the highest score possible, a 10/10 by the Common Vulnerability Scoring System. The attack works by including untrusted data in the logged message where an attacker can then establish a connection to a malicious server. The first red box is [Exploitation for Privilege Escalation](https://attack.mitre.org/techniques/T1068/), which describes when an adversary exploits vulnerabilities in a system to grant themselves higher permission levels, allowing them potential access to restricted information or commands and even taking over that system entirely. The next red box contains hijack execution flow and native API, which was also found in the previous shellshock graph. Here, the way the native API executed programs or commands was again hijacked, which could also lead to the unauthorized elevation of privilege mentioned earlier. 
 
 ### Tcp.sf
 ![image](https://github.com/WangWNico/sf-lab/assets/146199594/68230669-7394-4b1e-8558-0870b6c5ee00)
